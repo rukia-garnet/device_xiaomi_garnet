@@ -98,6 +98,10 @@ on property:sys.boot_completed=1
     setprop vendor.powerhal.init 1
 
 on property:persist.sys.device_provisioned=1 && property:sys.boot_completed=1
+    # Cap background CPU utilization
+    write /dev/cpuctl/background/cpu.uclamp.max 60
+    # Cap system-background CPU utilization
+    write /dev/cpuctl/system-background/cpu.uclamp.max 70
     # Cap dex2oat cpu utilization
     write /dev/cpuctl/dex2oat/cpu.uclamp.max 60
 
