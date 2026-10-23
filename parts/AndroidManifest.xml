@@ -39,6 +39,7 @@
         android:persistent="true"
         android:defaultToDeviceProtectedStorage="true"
         android:directBootAware="true"
+        android:enableOnBackInvokedCallback="true"
         android:theme="@style/Theme.SubSettingsBase">
 
         <receiver
