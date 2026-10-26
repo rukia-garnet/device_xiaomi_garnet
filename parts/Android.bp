@@ -6,22 +6,46 @@
 
 android_app {
     name: "XiaomiParts",
+    defaults: [
+        "SettingsLibDefaults",
+        "platform_app_defaults",
+    ],
 
-    srcs: ["src/**/*.java"],
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java"
+    ],
 
     certificate: "platform",
+    resource_dirs: ["res"],
     platform_apis: true,
     system_ext_specific: true,
     privileged: true,
 
+    use_embedded_native_libs: true,
+
     static_libs: [
         "org.lineageos.settings.resources",
+        "SpaLib",
+        "androidx.activity_activity-compose",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.material_material-icons-core",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+    ],
+
+    kotlincflags: [
+        "-Xjvm-default=all",
+        "-opt-in=kotlin.RequiresOptIn",
+        "-opt-in=androidx.compose.material3.ExperimentalMaterial3ExpressiveApi",
+        "-P plugin:androidx.compose.compiler.plugins.kotlin:sourceInformation=true",
     ],
 
     required: [
         "privapp_whitelist_org.lineageos.settings.xml",
     ],
-
 }
 
 prebuilt_etc {
