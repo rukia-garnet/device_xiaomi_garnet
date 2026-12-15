@@ -14,7 +14,7 @@
 // limitations under the License.
 
 cc_library_static {
-    name: "libcameraservice_extension.xiaomi_sm7435",
+    name: "libcameraservice_extension.garnet",
     srcs: ["CameraProviderExtension.cpp"],
     include_dirs: [
         "frameworks/av/services/camera/libcameraservice/common"
