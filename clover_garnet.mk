@@ -16,7 +16,7 @@ $(call inherit-product, vendor/clover/config/common_full_phone.mk)
 $(call inherit-product, device/xiaomi/garnet/device.mk)
 
 # Clover Assortment
-CLOVER_MAINTAINER := rukia
+CLOVER_MAINTAINER := RainZ
 CLOVER_BUILDTYPE := OFFICIAL
 TARGET_ENABLE_BLUR := true
 TARGET_SUPPORTS_QUICK_TAP := true
@@ -25,6 +25,7 @@ TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_BUILD_APERTURE_CAMERA := false
 TARGET_DISABLE_EPPE := true
 
+# Device Information
 PRODUCT_NAME := clover_garnet
 PRODUCT_DEVICE := garnet
 PRODUCT_MANUFACTURER := Xiaomi
